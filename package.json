@@ -1,0 +1,12 @@
+{
+  "name": "researchlens-ai",
+  "version": "1.0.0",
+  "scripts": {
+    "build": "npm run build --prefix frontend && npm run build --prefix backend",
+    "start": "node backend/dist/main.js",
+    "dev": "npm run build --prefix frontend && npm run dev --prefix backend"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.0"
+  }
+}
